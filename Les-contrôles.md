@@ -3,4 +3,4 @@
 `Q` ou flèche gauche : Aller a gauche
 `D` ou flèche droite : Aller a droite
 
-Ce sont les seules touches ! Pas plus compliqué !
+||Ce sont les seules touches ! Pas plus compliqué !||
